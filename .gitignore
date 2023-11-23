@@ -16,7 +16,6 @@
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -41,3 +40,4 @@ testem.log
 Thumbs.db
 
 /scuttle-bot-win32-x64
+config.bat
